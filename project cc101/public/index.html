@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101113">
+  <meta name="description" content="DOTA 2 HUB — a cinematic, independent guide to Dota 2 heroes, game information, esports, and official updates.">
+  <title>Home — DOTA 2 HUB</title>
+  <link rel="preconnect" href="https://cdn.cloudflare.steamstatic.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="database.js" defer></script>
+</head>
+<body class="page-home">
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Dota 2 Hub home"><span>DOTA 2 <b>HUB</b></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="heroes.html">Heroes</a><a href="items.html">Items</a><a href="roles.html">Roles</a><a href="learn.html">Learn</a><a href="esports.html">Esports</a><a href="news.html">News</a><a href="gallery.html">Gallery</a><a href="about.html">About</a></nav>
+    <a class="header-cta" href="learn.html#beginner">New player guide <span>↗</span></a>
+  </header>
+  <main class="page-main page-main--home">
+<section class="hero-banner" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content wrap">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE ULTIMATE DOTA 2 FIELD GUIDE</p>
+        <h1>KNOW THE<br><span>BATTLEFIELD.</span></h1>
+        <p class="hero-lede">Explore Heroes. Master Strategies.<br>Discover the World of Dota 2.</p>
+        <div class="hero-actions"><a class="button button-red" href="heroes.html">Explore heroes <span>→</span></a><a class="button button-outline" href="learn.html">How to play</a><a class="button button-play" href="https://store.steampowered.com/app/570/Dota_2/" target="_blank" rel="noopener">Play now <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-diamond">◆</span> An independent fan-made learning resource. Not affiliated with Valve.</div>
+      </div>
+      <div class="hero-caption">A WORLD OF BATTLE &nbsp;·&nbsp; TWO ANCIENTS &nbsp;·&nbsp; ENDLESS POSSIBILITIES</div>
+    </section>
+<section class="intro-section wrap section-pad">
+      <div class="section-kicker">WELCOME TO THE ARENA <span>01 / OVERVIEW</span></div>
+      <div class="intro-grid">
+        <div><h2>One battlefield.<br><em>Infinite ways to play.</em></h2></div>
+        <div class="intro-copy"><p>Dota 2 is a free-to-play multiplayer online battle arena (MOBA) from Valve. Two teams of five choose from a vast roster of heroes, work together, and fight to destroy the opposing team's Ancient.</p><p>New to the game or refining your fundamentals— DOTA 2 HUB brings the essentials together—heroes, items, roles, and learning resources—in one place.</p><a class="text-link" href="learn.html">Get to know the game <span>→</span></a></div>
+      </div>
+      <div class="quick-stats"><div><strong>5 <small>v</small> 5</strong><span>TEAM BATTLES</span></div><div><strong>3</strong><span>LANES TO MASTER</span></div><div><strong>1</strong><span>ANCIENT TO DESTROY</span></div><div><strong>∞</strong><span>WAYS TO STRATEGIZE</span></div></div>
+      <div class="popular-guides">
+        <div class="popular-guides-heading"><span class="eyebrow">POPULAR FIELD GUIDES</span><a class="text-link" href="learn.html#beginner">All learning resources <span>→</span></a></div>
+        <div class="guide-shortcuts">
+          <a href="learn.html#beginner"><span>01 / START HERE</span><strong>Beginner's guide</strong><i>→</i></a>
+          <a href="roles.html"><span>02 / TEAMPLAY</span><strong>Find your position</strong><i>→</i></a>
+        </div>
+      </div>
+    </section>
+    <section class="feature-section section-pad home-featured" id="featured">
+      <div class="wrap">
+        <div class="section-kicker">CHOOSE YOUR FIGHTER <span>FEATURED HEROES</span></div>
+        <div class="section-heading"><div><h2>Meet the <em>heroes</em></h2><p>Every hero brings a different toolkit. Find the one that fits your style.</p></div><a class="text-link" href="heroes.html">Browse all heroes <span>↗</span></a></div>
+        <div class="featured-heroes" id="featured-heroes"><p class="database-status">Loading featured heroes…</p></div>
+        <div class="database-status" id="hero-home-status" aria-live="polite" hidden></div>
+      </div>
+    </section>
+    <section class="home-highlights section-pad" id="highlights">
+      <div class="wrap">
+        <div class="section-kicker">BEYOND THE BATTLEFIELD <span>FIELD NOTES</span></div>
+        <div class="section-heading"><div><h2>Explore the <em>Dota world</em></h2><p>Go deeper with verified sources and practical learning resources.</p></div></div>
+        <div class="home-highlight-grid">
+          <a class="learn-card home-highlight" href="news.html"><span class="eyebrow">OFFICIAL UPDATES</span><h3>Dota 2 news</h3><p>Follow Valve announcements and patch history. This hub links to official posts instead of inventing dates or headlines.</p><span class="text-link">Browse news <span>↗</span></span></a>
+          <a class="learn-card home-highlight" href="esports.html"><span class="eyebrow">THE INTERNATIONAL</span><h3>Esports highlights</h3><p>Learn about Dota's world championship and competitive scene, with links to official event sources.</p><span class="text-link">Explore esports <span>↗</span></span></a>
+          <a class="learn-card home-highlight" href="learn.html"><span class="eyebrow">START LEARNING</span><h3>Game fundamentals</h3><p>Understand the objectives, core systems, and beginner basics that help make each match clearer.</p><span class="text-link">Visit the guides <span>↗</span></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-main">
+      <div class="footer-brand"><a class="brand" href="index.html"><span>DOTA 2 <b>HUB</b></span></a><p>An independent fan-made field guide for learning about Dota 2. Heroes, strategy, and the world around the game.</p></div>
+      <div class="footer-links"><h4>EXPLORE</h4><a href="heroes.html">Heroes</a><a href="items.html">Items</a><a href="roles.html">Roles</a><a href="gallery.html">Gallery</a></div>
+      <div class="footer-links"><h4>LEARN</h4><a href="learn.html">Learn</a><a href="learn.html#beginner">Beginner's guide</a><a href="esports.html">Esports</a><a href="news.html">News</a><a href="about.html">About</a></div>
+      <div class="footer-links"><h4>OFFICIAL SOURCES</h4><a href="https://www.dota2.com/" target="_blank" rel="noopener">Dota2.com ↗</a><a href="https://www.dota2.com/news" target="_blank" rel="noopener">Official news ↗</a><a href="https://www.dota2.com/patches" target="_blank" rel="noopener">Patch notes ↗</a><a href="https://www.dota2.com/esports" target="_blank" rel="noopener">Esports ↗</a></div>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 DOTA 2 HUB — FAN-MADE EDUCATIONAL PROJECT</span><span>Dota 2 is a registered trademark of Valve Corporation. This site is not affiliated with or endorsed by Valve.</span></div>
+  </footer>
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+</body>
+</html>

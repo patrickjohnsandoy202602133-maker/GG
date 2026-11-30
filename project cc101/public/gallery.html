@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101113">
+  <meta name="description" content="Browse Dota 2 hero artwork, gameplay screenshots, and esports imagery in an interactive gallery.">
+  <title>Gallery — DOTA 2 HUB</title>
+  <link rel="preconnect" href="https://cdn.cloudflare.steamstatic.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="page-gallery">
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Dota 2 Hub home"><span>DOTA 2 <b>HUB</b></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="heroes.html">Heroes</a><a href="items.html">Items</a><a href="roles.html">Roles</a><a href="learn.html">Learn</a><a href="esports.html">Esports</a><a href="news.html">News</a><a href="gallery.html" aria-current="page">Gallery</a><a href="about.html">About</a></nav>
+    <a class="header-cta" href="learn.html#beginner">New player guide <span>↗</span></a>
+  </header>
+  <main class="page-main page-main--gallery">
+<section class="gallery-section section-pad" id="gallery">
+      <div class="wrap">
+        <div class="section-kicker">A WORLD WORTH EXPLORING <span>09 / GALLERY</span></div>
+        <div class="section-heading"><div><h2>Moments from <em>the battlefield</em></h2><p>Official hero artwork, gameplay screenshots, and tournament imagery. Select an image to view it larger.</p></div></div>
+        <div class="gallery-filters" role="group" aria-label="Filter gallery"><button class="active" data-gallery-filter="all">All</button><button data-gallery-filter="heroes">Heroes</button><button data-gallery-filter="gameplay">Gameplay</button><button data-gallery-filter="esports">Esports</button><button data-gallery-filter="world">World & art</button></div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+        <p class="data-note">Images are served by Valve/Steam's Dota 2 and Steam Store CDNs. <a href="https://store.steampowered.com/app/570/Dota_2/" target="_blank" rel="noopener">Official Steam gallery</a> · <a href="https://www.dota2.com/esports/ti" target="_blank" rel="noopener">The International</a>. Dota 2 and its artwork are property of Valve Corporation.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-main">
+      <div class="footer-brand"><a class="brand" href="index.html"><span>DOTA 2 <b>HUB</b></span></a><p>An independent fan-made field guide for learning about Dota 2. Heroes, strategy, and the world around the game.</p></div>
+      <div class="footer-links"><h4>EXPLORE</h4><a href="heroes.html">Heroes</a><a href="items.html">Items</a><a href="roles.html">Roles</a><a href="gallery.html">Gallery</a></div>
+      <div class="footer-links"><h4>LEARN</h4><a href="learn.html">Learn</a><a href="learn.html#beginner">Beginner's guide</a><a href="esports.html">Esports</a><a href="news.html">News</a><a href="about.html">About</a></div>
+      <div class="footer-links"><h4>OFFICIAL SOURCES</h4><a href="https://www.dota2.com/" target="_blank" rel="noopener">Dota2.com ↗</a><a href="https://www.dota2.com/news" target="_blank" rel="noopener">Official news ↗</a><a href="https://www.dota2.com/patches" target="_blank" rel="noopener">Patch notes ↗</a><a href="https://www.dota2.com/esports" target="_blank" rel="noopener">Esports ↗</a></div>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 DOTA 2 HUB — FAN-MADE EDUCATIONAL PROJECT</span><span>Dota 2 is a registered trademark of Valve Corporation. This site is not affiliated with or endorsed by Valve.</span></div>
+  </footer>
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview"><button class="lightbox-close" aria-label="Close preview">×</button><button class="lightbox-prev" aria-label="Previous image">‹</button><img id="lightbox-image" alt=""><button class="lightbox-next" aria-label="Next image">›</button><p id="lightbox-caption"></p></div>
+</body>
+</html>

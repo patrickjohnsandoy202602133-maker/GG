@@ -5,6 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const projectRoot = path.dirname(fileURLToPath(import.meta.url));
+const publicRoot = path.join(projectRoot, "public");
 dotenv.config({ path: path.join(projectRoot, ".env") });
 
 const API_BASE_URL = "https://api.xkiro.com/v1";
@@ -181,7 +182,7 @@ app.post("/api/chat", async (request, response) => {
   return response.json({ reply: reply.trim() });
 });
 
-app.use(express.static(projectRoot, { dotfiles: "deny" }));
+app.use(express.static(publicRoot, { dotfiles: "deny" }));
 
 app.use((error, _request, response, _next) => {
   if (error.type === "entity.parse.failed") {

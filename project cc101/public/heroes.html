@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101113">
+  <meta name="description" content="Explore the complete Dota 2 hero roster with searchable profiles, filters, abilities, and statistics.">
+  <title>Heroes — DOTA 2 HUB</title>
+  <link rel="preconnect" href="https://cdn.cloudflare.steamstatic.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="database.js" defer></script>
+</head>
+<body class="page-heroes">
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Dota 2 Hub home"><span>DOTA 2 <b>HUB</b></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="heroes.html" aria-current="page">Heroes</a><a href="items.html">Items</a><a href="roles.html">Roles</a><a href="learn.html">Learn</a><a href="esports.html">Esports</a><a href="news.html">News</a><a href="gallery.html">Gallery</a><a href="about.html">About</a></nav>
+    <a class="header-cta" href="learn.html#beginner">New player guide <span>↗</span></a>
+  </header>
+  <main class="page-main page-main--heroes">
+<section class="feature-section section-pad" id="heroes">
+      <div class="wrap">
+        <div class="section-kicker">CHOOSE YOUR FIGHTER <span>02 / HERO ENCYCLOPEDIA</span></div>
+        <div class="section-heading"><div><h2>Meet the <em>heroes</em></h2><p>Every hero brings a different toolkit. Find the one that fits your style.</p></div><a class="text-link" href="#hero-directory">Browse the roster <span>→</span></a></div>
+        <div class="featured-heroes" id="featured-heroes"><p class="database-status">Loading featured heroes…</p></div>
+        <div class="directory-panel" id="hero-directory">
+          <div class="directory-title"><div><span class="eyebrow">THE HERO ARCHIVE</span><h3>Find your next <em>main</em></h3></div><span class="result-count" id="hero-count"></span></div>
+          <div class="filters">
+            <label class="search-field"><span>⌕</span><input type="search" id="hero-search" placeholder="Search heroes..." aria-label="Search heroes by name"></label>
+            <select id="hero-attribute" aria-label="Filter by attribute"><option value="all">All attributes</option><option>Strength</option><option>Agility</option><option>Intelligence</option><option>Universal</option></select>
+            <select id="hero-role" aria-label="Filter by role"><option value="all">All roles</option></select>
+            <select id="hero-sort" aria-label="Sort heroes"><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select>
+            <button class="reset-button" id="hero-reset" type="button">Reset filters</button>
+          </div>
+          <div class="hero-grid" id="hero-grid"></div>
+          <div class="database-status" id="hero-status" aria-live="polite">Loading the full hero roster from OpenDota…</div>
+          <p class="data-note">Hero and ability data from the <a href="https://docs.opendota.com/" target="_blank" rel="noopener">OpenDota API</a>; images from Valve's Steam CDN. Fields not provided by the source are marked unavailable.</p>
+        </div>
+        <div class="detail-panel hidden" id="hero-detail" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-main">
+      <div class="footer-brand"><a class="brand" href="index.html"><span>DOTA 2 <b>HUB</b></span></a><p>An independent fan-made field guide for learning about Dota 2. Heroes, strategy, and the world around the game.</p></div>
+      <div class="footer-links"><h4>EXPLORE</h4><a href="heroes.html">Heroes</a><a href="items.html">Items</a><a href="roles.html">Roles</a><a href="gallery.html">Gallery</a></div>
+      <div class="footer-links"><h4>LEARN</h4><a href="learn.html">Learn</a><a href="learn.html#beginner">Beginner's guide</a><a href="esports.html">Esports</a><a href="news.html">News</a><a href="about.html">About</a></div>
+      <div class="footer-links"><h4>OFFICIAL SOURCES</h4><a href="https://www.dota2.com/" target="_blank" rel="noopener">Dota2.com ↗</a><a href="https://www.dota2.com/news" target="_blank" rel="noopener">Official news ↗</a><a href="https://www.dota2.com/patches" target="_blank" rel="noopener">Patch notes ↗</a><a href="https://www.dota2.com/esports" target="_blank" rel="noopener">Esports ↗</a></div>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 DOTA 2 HUB — FAN-MADE EDUCATIONAL PROJECT</span><span>Dota 2 is a registered trademark of Valve Corporation. This site is not affiliated with or endorsed by Valve.</span></div>
+  </footer>
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+</body>
+</html>
